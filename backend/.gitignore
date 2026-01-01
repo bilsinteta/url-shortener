@@ -1,0 +1,30 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+shortener-backend
+
+# API Keys and Secrets
+.env
+.env.*
+! .env.example
+
+# Test binary
+*.test
+
+# Output
+*.out
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vendor
+vendor/
